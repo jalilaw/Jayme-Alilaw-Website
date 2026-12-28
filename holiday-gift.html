@@ -519,6 +519,7 @@ nav {
 .gift-desc { grid-column:1/-1; font-size:0.98rem; line-height:1.6; color:var(--ink-muted); margin-top:0.4rem; }
 .form-row > .form-group { min-width:0; }
 .section .form-submit-note { font-size:0.9rem; margin:0; max-width:none; }
+.section .gift-terms { font-size:0.85rem; color:var(--ink-faint); margin:1.6rem 0 0; max-width:80ch; }
 .gift-done { background:var(--sage-tint); border-radius:16px; padding:2.75rem; }
 .gift-done h3 { font-family:'Bodoni Moda', serif; font-weight:500; font-size:1.6rem; color:var(--sage-deep); margin-bottom:0.6rem; }
 .gift-done p { margin:0; }
@@ -553,7 +554,7 @@ nav {
     <div class="page-eyebrow">Holiday gift certificates</div>
     <h1 class="page-title">Give them time <em>with their own chart.</em></h1>
     <p class="page-intro">A gift certificate for a one-on-one astrology reading with me. You choose the reading and write the note. They choose the day.</p>
-    <div class="facts"><span>From $100</span><span>Virtual</span><span>Sent by email</span></div>
+    <div class="facts"><span>From $100</span><span>On Zoom</span><span>On sale through December 31</span></div>
     <div class="hero-actions"><a href="#gift" class="btn btn-gold">Choose a gift</a></div>
   </div>
 </section>
@@ -561,7 +562,7 @@ nav {
 <!-- GIFT FORM -->
 <section class="section" id="gift">
   <div class="section-label">Choose a gift</div>
-  <h2>Four readings, <em>one for the person you have in mind.</em></h2>
+  <h2>Two readings. <em>Choose the one that fits them.</em></h2>
   <form id="gift-form" name="holiday-gift" method="POST" data-netlify="true" netlify-honeypot="bot-field">
     <input type="hidden" name="form-name" value="holiday-gift"/>
     <p style="position:absolute; left:-9999px;" aria-hidden="true"><label>Leave this field blank: <input name="bot-field" tabindex="-1"/></label></p>
@@ -572,31 +573,15 @@ nav {
           <span class="gift-card">
             <span class="gift-name">Mini Reading</span><span class="gift-price">$100</span>
             <span class="gift-dur">30 minutes</span>
-            <span class="gift-desc">One question or one theme, answered through their chart.</span>
+            <span class="gift-desc">One question or theme in their chart.</span>
           </span>
         </label>
         <label class="gift">
-          <input type="radio" name="gift" value="Transit &amp; Year-Ahead Reading ($200)" data-key="transit" required/>
+          <input type="radio" name="gift" value="Natal Chart Reading ($250)" data-key="natal" required/>
           <span class="gift-card">
-            <span class="gift-name">Transit &amp; Year-Ahead Reading</span><span class="gift-price">$200</span>
-            <span class="gift-dur">60 minutes</span>
-            <span class="gift-desc">What's active in their chart now and across the coming year. A good fit for January.</span>
-          </span>
-        </label>
-        <label class="gift">
-          <input type="radio" name="gift" value="Natal Chart Reading ($300)" data-key="natal" required/>
-          <span class="gift-card">
-            <span class="gift-name">Natal Chart Reading</span><span class="gift-price">$300</span>
+            <span class="gift-name">Natal Chart Reading</span><span class="gift-price">$250</span>
             <span class="gift-dur">90 minutes</span>
-            <span class="gift-desc">The full portrait of their birth chart. Give this one if they have never had a reading.</span>
-          </span>
-        </label>
-        <label class="gift">
-          <input type="radio" name="gift" value="Soul Chart Session ($750)" data-key="soul" required/>
-          <span class="gift-card">
-            <span class="gift-name">Soul Chart Session</span><span class="gift-price">$750</span>
-            <span class="gift-dur">90 to 120 minutes</span>
-            <span class="gift-desc">Astrology, coaching and tarot in one session, for someone standing at a crossroads.</span>
+            <span class="gift-desc">Their full birth chart. The regular price is $300.</span>
           </span>
         </label>
     </fieldset>
@@ -611,6 +596,7 @@ nav {
       <p class="form-submit-note" id="gift-next">I'll email you a payment link. Once it's paid, I'll email you the certificate to pass on.</p>
       <p class="form-submit-note" id="gift-error" role="alert" hidden>Something went wrong. Please email <a href="mailto:coaching@jayme-alilaw.com">coaching@jayme-alilaw.com</a> and I'll take care of it.</p>
     </div>
+    <p class="gift-terms">Holiday certificates are on sale through December 31, 2026. Readings are held on Zoom and should be booked within one year of purchase. After that, the amount paid can still be applied toward a reading at the regular price. One free reschedule with 24 hours' notice; a no-show forfeits the reading. Each certificate covers the reading checked on it. Transferable; not refundable or redeemable for cash.</p>
   </form>
   <div class="gift-done" id="gift-done" role="status" tabindex="-1" hidden><h3>Thank you. I have your request.</h3><p>I'll email you a payment link. Once it's paid, I'll email you the certificate to pass on.</p></div>
 </section>
@@ -623,7 +609,7 @@ nav {
     <ol class="arc">
       <li><div><h3>You choose</h3><p>Pick a reading, tell me who it's for, and pay online.</p></div></li>
       <li><div><h3>I send the certificate</h3><p>It comes to your email with their name and your note, so you decide when they see it.</p></div></li>
-      <li><div><h3>They choose the time</h3><p>They email me to book. I'll ask for their birth date, birth time and birth place, so you don't have to find them out.</p></div></li>
+      <li><div><h3>They choose the time</h3><p>The certificate tells them where to book online. I hold one reading per week, in the order certificates are redeemed.</p></div></li>
     </ol>
   </section>
 </div>
@@ -684,9 +670,7 @@ nav {
    While a link is empty, the buyer is told the payment link will come by email. */
 const PAYMENT_LINKS = {
   mini:    '',
-  transit: '',
-  natal:   '',
-  soul:    ''
+  natal:   ''
 };
 
 const form = document.getElementById('gift-form');
