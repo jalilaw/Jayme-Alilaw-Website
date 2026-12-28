@@ -525,13 +525,15 @@ nav {
 .gift-done { background:var(--sage-tint); border-radius:16px; padding:2.75rem; }
 .gift-done h3 { font-family:'Bodoni Moda', serif; font-weight:500; font-size:1.6rem; color:var(--sage-deep); margin-bottom:0.6rem; }
 .gift-done p { margin:0; }
+.gift-done .pay-line, .cta-band .pay-line { font-size:1rem; }
 .pay-line { font-weight:600; line-height:1.7; }
-.pay-line span { display:inline-block; }
+.pay-line span { display:block; }
+.pay-line span + span { margin-top:1.7em; }
 #gift-done { scroll-margin-top:110px; }
 .gift-done .pay-line { margin-top:1.2rem; color:var(--ink); }
 .cta-band .pay-line { margin-top:1.8rem; color:var(--gold-on-ink); }
 [hidden] { display:none !important; }
-@media (max-width: 960px) { .gift-options, .form-row { grid-template-columns:1fr; } .contact-form { padding:2rem; } }
+@media (max-width: 960px) { .gift-options, .form-row { grid-template-columns:1fr; } .contact-form { padding:2rem; } .gift-done { padding:2rem 1.8rem; } }
 </style>
 </head>
 <body>
@@ -606,7 +608,7 @@ nav {
     </div>
     <p class="gift-terms">Holiday certificates are on sale through December 31, 2026. Readings are held on Zoom and should be booked within one year of purchase. After that, the amount paid can still be applied toward a reading at the regular price. One free reschedule with 24 hours' notice; a no-show forfeits the reading. Each certificate covers the reading checked on it. Transferable; not refundable or redeemable for cash.</p>
   </form>
-  <div class="gift-done" id="gift-done" role="status" tabindex="-1" hidden><h3>Thank you. I have your request.</h3><p>To pay for your certificate, use whichever of these is easiest. Once it's paid, I'll email you the certificate to pass on.</p><p class="pay-line"><span>Venmo @jayme-alilaw ·</span> <span>Cash App $Jalilaw ·</span> <span>Zelle coaching@jayme-alilaw.com</span></p></div>
+  <div class="gift-done" id="gift-done" role="status" tabindex="-1" hidden><h3>Thank you. I have your request.</h3><p>To pay for your certificate, use whichever of these is easiest. Once it's paid, I'll email you the certificate to pass on.</p><p class="pay-line"><span>Venmo @jayme-alilaw</span> <span>Cash App $Jalilaw</span> <span>Zelle coaching@jayme-alilaw.com</span></p></div>
 </section>
 
 <!-- HOW IT WORKS -->
@@ -629,7 +631,7 @@ nav {
     <div class="cta-eyebrow">Holiday gift certificates</div>
     <h2 class="cta-heading">Ask me which one fits.</h2>
     <p class="cta-note" style="margin-top:0">Email <a href="mailto:coaching@jayme-alilaw.com">coaching@jayme-alilaw.com</a>, tell me a little about them, and I'll point you to the right reading.</p>
-    <p class="pay-line"><span>Venmo @jayme-alilaw ·</span> <span>Cash App $Jalilaw ·</span> <span>Zelle coaching@jayme-alilaw.com</span></p>
+    <p class="pay-line"><span>Venmo @jayme-alilaw</span> <span>Cash App $Jalilaw</span> <span>Zelle coaching@jayme-alilaw.com</span></p>
   </div>
 </section>
 </div>
