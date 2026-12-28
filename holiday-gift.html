@@ -523,6 +523,11 @@ nav {
 .gift-done { background:var(--sage-tint); border-radius:16px; padding:2.75rem; }
 .gift-done h3 { font-family:'Bodoni Moda', serif; font-weight:500; font-size:1.6rem; color:var(--sage-deep); margin-bottom:0.6rem; }
 .gift-done p { margin:0; }
+.pay-line { font-weight:600; line-height:1.7; }
+.pay-line span { display:inline-block; }
+#gift-done { scroll-margin-top:110px; }
+.gift-done .pay-line { margin-top:1.2rem; color:var(--ink); }
+.cta-band .pay-line { margin-top:1.8rem; color:var(--gold-on-ink); }
 [hidden] { display:none !important; }
 @media (max-width: 960px) { .gift-options, .form-row { grid-template-columns:1fr; } .contact-form { padding:2rem; } }
 </style>
@@ -569,7 +574,7 @@ nav {
     <fieldset class="gift-options">
       <legend>Choose a gift certificate</legend>
         <label class="gift">
-          <input type="radio" name="gift" value="Mini Reading ($100)" data-key="mini" required/>
+          <input type="radio" name="gift" value="Mini Reading ($100)" required/>
           <span class="gift-card">
             <span class="gift-name">Mini Reading</span><span class="gift-price">$100</span>
             <span class="gift-dur">30 minutes</span>
@@ -577,7 +582,7 @@ nav {
           </span>
         </label>
         <label class="gift">
-          <input type="radio" name="gift" value="Natal Chart Reading ($250)" data-key="natal" required/>
+          <input type="radio" name="gift" value="Natal Chart Reading ($250)" required/>
           <span class="gift-card">
             <span class="gift-name">Natal Chart Reading</span><span class="gift-price">$250</span>
             <span class="gift-dur">90 minutes</span>
@@ -593,12 +598,12 @@ nav {
       <div class="form-group"><label for="recipient">Who it's for (name on the certificate)</label><input type="text" id="recipient" name="recipient" autocomplete="off" required/></div>
       <div class="form-group"><label for="note">A note to them (optional)</label><textarea id="note" name="note"></textarea></div>
       <button type="submit" class="btn btn-gold" id="gift-submit" style="white-space:normal;">Request this certificate</button>
-      <p class="form-submit-note" id="gift-next">I'll email you a payment link. Once it's paid, I'll email you the certificate to pass on.</p>
+      <p class="form-submit-note" >You'll see how to pay next. Once it's paid, I'll email you the certificate to pass on.</p>
       <p class="form-submit-note" id="gift-error" role="alert" hidden>Something went wrong. Please email <a href="mailto:coaching@jayme-alilaw.com">coaching@jayme-alilaw.com</a> and I'll take care of it.</p>
     </div>
     <p class="gift-terms">Holiday certificates are on sale through December 31, 2026. Readings are held on Zoom and should be booked within one year of purchase. After that, the amount paid can still be applied toward a reading at the regular price. One free reschedule with 24 hours' notice; a no-show forfeits the reading. Each certificate covers the reading checked on it. Transferable; not refundable or redeemable for cash.</p>
   </form>
-  <div class="gift-done" id="gift-done" role="status" tabindex="-1" hidden><h3>Thank you. I have your request.</h3><p>I'll email you a payment link. Once it's paid, I'll email you the certificate to pass on.</p></div>
+  <div class="gift-done" id="gift-done" role="status" tabindex="-1" hidden><h3>Thank you. I have your request.</h3><p>To pay for your certificate, use whichever of these is easiest. Once it's paid, I'll email you the certificate to pass on.</p><p class="pay-line"><span>Venmo @jayme-alilaw ·</span> <span>Cash App $Jalilaw ·</span> <span>Zelle coaching@jayme-alilaw.com</span></p></div>
 </section>
 
 <!-- HOW IT WORKS -->
@@ -607,7 +612,7 @@ nav {
     <div class="section-label">How it works</div>
     <h2>You give it. <em>They book it.</em></h2>
     <ol class="arc">
-      <li><div><h3>You choose</h3><p>Pick a reading, tell me who it's for, and pay online.</p></div></li>
+      <li><div><h3>You choose</h3><p>Pick a reading, tell me who it's for, and pay by Venmo, Cash App or Zelle.</p></div></li>
       <li><div><h3>I send the certificate</h3><p>It comes to your email with their name and your note, so you decide when they see it.</p></div></li>
       <li><div><h3>They choose the time</h3><p>The certificate tells them where to book online. I hold one reading per week, in the order certificates are redeemed.</p></div></li>
     </ol>
@@ -621,6 +626,7 @@ nav {
     <div class="cta-eyebrow">Holiday gift certificates</div>
     <h2 class="cta-heading">Ask me which one fits.</h2>
     <p class="cta-note" style="margin-top:0">Email <a href="mailto:coaching@jayme-alilaw.com">coaching@jayme-alilaw.com</a>, tell me a little about them, and I'll point you to the right reading.</p>
+    <p class="pay-line"><span>Venmo @jayme-alilaw ·</span> <span>Cash App $Jalilaw ·</span> <span>Zelle coaching@jayme-alilaw.com</span></p>
   </div>
 </section>
 </div>
@@ -666,31 +672,12 @@ nav {
 </footer>
 
 <script>
-/* Paste a payment link between the quotes and that gift goes straight to checkout.
-   While a link is empty, the buyer is told the payment link will come by email. */
-const PAYMENT_LINKS = {
-  mini:    '',
-  natal:   ''
-};
-
 const form = document.getElementById('gift-form');
 const button = document.getElementById('gift-submit');
-const next = document.getElementById('gift-next');
 const error = document.getElementById('gift-error');
-const requestNote = next.textContent;
-const chosen = () => form.querySelector('input[name="gift"]:checked');
-const payLink = () => chosen() ? PAYMENT_LINKS[chosen().dataset.key] : '';
-
-function refresh() {
-  button.textContent = payLink() ? 'Continue to payment' : 'Request this certificate';
-  next.textContent = payLink() ? "Next is secure checkout. Once it's paid, I'll email you the certificate to pass on." : requestNote;
-}
-form.addEventListener('change', refresh);
-refresh();
 
 form.addEventListener('submit', async e => {
   e.preventDefault();
-  const link = payLink();
   button.disabled = true;
   error.hidden = true;
   try {
@@ -700,7 +687,6 @@ form.addEventListener('submit', async e => {
       body: new URLSearchParams(new FormData(form)).toString()
     });
     if (!res.ok) throw new Error(res.status);
-    if (link) { window.location.href = link; return; }
     form.hidden = true;
     const done = document.getElementById('gift-done');
     done.hidden = false;
