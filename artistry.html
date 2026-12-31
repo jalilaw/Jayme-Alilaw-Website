@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Jayme Alilaw · Soprano, opera and concert performer in Atlanta</title>
+<meta name="description" content="Soprano Jayme Alilaw sings opera, concert repertoire, Spirituals and new works. Biography, recordings, signature programs and booking."/>
+<link rel="canonical" href="https://jayme-alilaw.com/artistry"/>
+
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Jayme Alilaw"/>
+<meta property="og:title" content="Artistry · Jayme Alilaw"/>
+<meta property="og:description" content="I sing the stories that need to be heard. Opera, concert repertoire, Spirituals and new works."/>
+<meta property="og:url" content="https://jayme-alilaw.com/artistry"/>
+<meta property="og:image" content="https://jayme-alilaw.com/images/blog-hero.jpg"/>
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Artistry · Jayme Alilaw"/>
+<meta name="twitter:description" content="I sing the stories that need to be heard. Opera, concert repertoire, Spirituals and new works."/>
+<meta name="twitter:image" content="https://jayme-alilaw.com/images/blog-hero.jpg"/>
+
+<link rel="icon" href="images/brand/mask-gold.png" type="image/png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet"/>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://jayme-alilaw.com/#person",
+      "name": "Jayme Alilaw",
+      "url": "https://jayme-alilaw.com/",
+      "hasOccupation": { "@type": "Occupation", "name": "Opera singer" },
+      "sameAs": ["https://instagram.com/sangmsjayme", "https://www.youtube.com/@sangmsjayme"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jayme-alilaw.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Artistry", "item": "https://jayme-alilaw.com/artistry" }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+:root {
+  /* Jayme Alilaw brand system */
+  --gold: #b09048;
+  --gold-text: #7d6428;
+  --gold-tint: #efe4c8;
+  --gold-on-ink: #d3b463;
+  --cream: #f5ead8;
+  --surface: #f9f4ed;
+  --sage: #7a8a5e;
+  --sage-text: #56633f;
+  --sage-deep: #3d472b;
+  --sage-tint: #e1eecc;
+  --sage-on-ink: #aebf92;
+  --mauve: #8f6382;
+  --mauve-text: #714e68;
+  --mauve-deep: #5c3e55;
+  --mauve-tint: #ece0e9;
+  --mauve-on-ink: #b58fac;
+  --ink: #201e1d;
+  --ink-muted: #474238;
+  --ink-faint: #645c50;
+  --label: #82796a;
+  --on-ink: #dcd3c4;
+  --on-ink-label: #a99878;
+  --hairline: rgba(32,30,29,0.16);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin:0; padding:0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Figtree', 'Helvetica Neue', sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed;
+  top:0; left:0; right:0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 4rem;
+  background: rgba(245,234,216,0.88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(32,30,29,0.22);
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+.nav-brand-mask { height: 32px; width: auto; display: block; }
+.nav-brand-wordmark { height: 16px; width: auto; display: block; }
+
+.nav-links {
+  display: flex;
+  gap: 2.2rem;
+  list-style: none;
+  align-items: center;
+}
+.nav-links a {
+  font-family: 'Figtree', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--gold-text); }
+.nav-links a.current { color: var(--gold-text); }
+
+/* hamburger */
+.hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; padding:4px; }
+.hamburger span { display:block; width:24px; height:1px; background:var(--ink); transition:0.3s; }
+
+/* ── PAGE HEADER ── */
+.page-header {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 12rem 4rem 6rem;
+  background: linear-gradient(135deg, var(--surface) 0%, var(--cream) 45%, var(--gold-tint) 100%);
+}
+
+.page-header-photo {
+  position: absolute;
+  right: 0; top: 0; bottom: 0;
+  width: 27%;
+  max-width: 420px;
+  z-index: 1;
+  border-left: 1px solid rgba(32,30,29,0.25);
+}
+.page-header-photo::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, var(--cream) 0%, transparent 30%);
+  z-index: 2;
+}
+.page-header-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 18%;
+}
+
+.page-header-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(245,234,216,1) 30%, rgba(245,234,216,0.5) 62%, transparent 100%);
+  z-index: 2;
+}
+
+.page-header-content {
+  position: relative;
+  z-index: 10;
+  max-width: 640px;
+}
+
+.page-eyebrow {
+  font-family: ui-monospace, 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-text);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.page-eyebrow::before {
+  content: '';
+  width: 40px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.page-title {
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(2.6rem, 5vw, 4.4rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 1.75rem;
+  max-width: 16ch;
+}
+.page-title em { color: var(--gold); font-style: italic; }
+
+.page-intro {
+  font-family: 'Figtree', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+  line-height: 1.7;
+  max-width: 56ch;
+}
+
+/* ── CLOSING CTA ── */
+.cta-band {
+  background: var(--ink);
+  border-radius: 16px;
+  padding: 5rem 4rem;
+  text-align: center;
+}
+.cta-band-inner { max-width: 640px; margin: 0 auto; }
+.cta-eyebrow {
+  font-family: ui-monospace, 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--on-ink-label);
+  margin-bottom: 1rem;
+}
+.cta-heading {
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 500;
+  color: var(--gold-on-ink);
+  margin-bottom: 1.2rem;
+  line-height: 1.15;
+}
+.cta-band .btn-gold {
+  background: var(--sage-on-ink);
+  color: var(--ink);
+}
+.cta-band .btn-gold:hover { background: var(--sage-tint); }
+
+/* ── BUTTONS ── */
+.btn {
+  display: inline-block;
+  font-family: 'Bodoni Moda', serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  transition: all 0.2s;
+  cursor: pointer;
+  border: none;
+  white-space: nowrap;
+}
+.btn-gold {
+  background: var(--sage);
+  color: var(--surface);
+}
+.btn-gold:hover { background: var(--sage-deep); }
+.btn-gold:focus-visible { outline: 2px solid var(--sage); outline-offset: 2px; }
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--hairline);
+  color: var(--ink);
+}
+.btn-outline:hover { border-color: var(--sage); color: var(--sage-text); }
+.btn-outline:focus-visible { outline: 2px solid var(--sage); outline-offset: 2px; }
+
+/* ── FOOTER ── */
+.footer-section {
+  background: var(--ink);
+  padding: 5rem 4rem 3rem;
+  border-top: 1px solid rgba(211,180,99,0.18);
+  position: relative;
+  z-index: 10;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 5rem;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding-bottom: 4rem;
+  border-bottom: 1px solid rgba(220,211,196,0.1);
+}
+
+.footer-brand p {
+  font-size: 0.9rem;
+  color: var(--on-ink);
+  line-height: 1.8;
+  margin-top: 1.5rem;
+  max-width: 32ch;
+}
+
+.footer-col h4 {
+  font-family: ui-monospace, 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--on-ink-label);
+  margin-bottom: 1.5rem;
+}
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 0.8rem; }
+.footer-col ul a {
+  font-size: 0.9rem;
+  color: var(--on-ink);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-col ul a:hover { color: var(--gold-on-ink); }
+
+.footer-bottom {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-bottom p {
+  font-size: 0.7rem;
+  color: rgba(220,211,196,0.35);
+  letter-spacing: 0.05em;
+}
+
+/* ── MOBILE ── */
+@media (max-width: 960px) {
+  nav { padding: 1.2rem 2rem; }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+
+  .page-header { padding: 8rem 2rem 4rem; }
+  .page-header-photo { display: none; }
+  .page-header-overlay { background: none; }
+  .page-header-content { max-width: 100%; }
+  .offerings { padding: 1rem 2rem 5rem; }
+  .doors-grid { grid-template-columns: 1fr; }
+  .cta-band { padding: 4rem 2rem; }
+
+  .footer-top { grid-template-columns: 1fr; gap: 3rem; }
+  .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+  .footer-section { padding: 4rem 2rem 2.5rem; }
+}
+
+/* ── SOUL CHART PAGE ── */
+.page-title { max-width: 19ch; }
+.facts { display:flex; flex-wrap:wrap; gap:0.6rem 1.6rem; margin:2rem 0 2.2rem; font-family: ui-monospace, 'JetBrains Mono', monospace; font-size:0.72rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--sage-text); }
+.facts span + span::before { content:'·'; margin-right:1.6rem; color:var(--label); }
+.hero-actions { display:flex; flex-wrap:wrap; gap:0.8rem; align-items:center; }
+.mobile-photo { display:none; }
+
+.section { max-width: 1100px; margin: 0 auto; padding: 6rem 4rem; }
+.section-narrow { max-width: 780px; }
+.section-label { font-family: ui-monospace, 'JetBrains Mono', monospace; font-size:0.68rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--sage-text); margin-bottom:1rem; display:flex; align-items:center; gap:1rem; }
+.section-label::before { content:''; width:32px; height:1px; background:var(--sage); }
+.section h2 { font-family:'Bodoni Moda', serif; font-weight:500; font-size:clamp(1.9rem, 3.4vw, 2.7rem); line-height:1.15; color:var(--ink); margin-bottom:1.8rem; max-width:22ch; }
+.section h2 em { color: var(--sage-text); font-style: italic; }
+.section p { font-size:1.05rem; color:var(--ink-muted); margin-bottom:1.2rem; max-width:62ch; }
+
+.for-list { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:1rem; }
+.for-list li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.for-list li { background:var(--sage-tint); border-radius:16px; padding:1.8rem 1.8rem; font-size:1rem; line-height:1.7; color:var(--ink); }
+
+.authority-band { background: var(--surface); border-top:1px solid var(--hairline); border-bottom:1px solid var(--hairline); }
+.authority-band .pull { font-family:'Bodoni Moda', serif; font-style:italic; font-size:1.35rem; line-height:1.5; color:var(--sage-deep); border-left:2px solid var(--sage); padding-left:1.4rem; margin:2rem 0; max-width:48ch; }
+
+.arc { list-style:none; counter-reset: arc; margin-top:1rem; }
+.arc li { counter-increment: arc; display:grid; grid-template-columns: 4.5rem 1fr; gap:1rem; padding:1.6rem 0; border-bottom:1px solid var(--hairline); }
+.arc li:first-child { border-top:1px solid var(--hairline); }
+.arc li::before { content: counter(arc, decimal-leading-zero); font-family:'Bodoni Moda', serif; font-style:italic; font-size:2rem; color:var(--gold); line-height:1; }
+.arc h3 { font-family:'Bodoni Moda', serif; font-weight:500; font-size:1.3rem; color:var(--sage-deep); margin-bottom:0.3rem; }
+.arc p { margin:0; font-size:1rem; }
+
+.quotes { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.quote { background: var(--sage-deep); color: var(--surface); border-radius:16px; padding:3rem; display:flex; flex-direction:column; justify-content:space-between; }
+.quote blockquote { font-family:'Bodoni Moda', serif; font-size:clamp(1.2rem, 1.9vw, 1.5rem); line-height:1.4; font-weight:400; max-width:30ch; }
+.quote cite { display:block; margin-top:1.6rem; font-style:normal; font-family: ui-monospace, 'JetBrains Mono', monospace; font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--sage-on-ink); }
+
+.two-col { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.card { border:1px solid var(--hairline); border-radius:16px; padding:2.4rem; }
+.card h3 { font-family:'Bodoni Moda', serif; font-weight:500; font-size:1.4rem; margin-bottom:0.8rem; color:var(--ink); }
+.card p { font-size:0.98rem; margin-bottom:1.2rem; }
+.text-link { font-size:0.75rem; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; color:var(--sage-text); text-decoration:none; }
+.text-link::after { content:' →'; }
+
+.closing { padding: 0 4rem 7rem; max-width:1300px; margin:0 auto; }
+.cta-note { margin-top:1.4rem; font-size:0.9rem; color:var(--on-ink); }
+.cta-note a { color: var(--gold-on-ink); }
+
+@media (max-width: 960px) {
+  .mobile-photo { display:block; margin:0 0 2rem; border-radius:16px; overflow:hidden; aspect-ratio: 4 / 3; }
+  .mobile-photo img { width:100%; height:100%; object-fit:cover; object-position:50% 22%; display:block; }
+  .section { padding: 4rem 2rem; }
+  .for-list, .two-col, .quotes { grid-template-columns:1fr; }
+  .quote { padding:2.6rem 2rem; }
+  .closing { padding: 0 2rem 5rem; }
+  .facts span + span::before { margin-right:1rem; }
+  .facts { gap:0.5rem 1rem; }
+}
+@media (max-width: 480px) { .arc li { grid-template-columns: 3rem 1fr; } .arc li::before { font-size:1.6rem; } }
+
+
+/* ── COACHING PAGE ── */
+.nav-cta { margin-left: 0.4rem; }
+.nav-links a.btn { color: var(--surface); font-size: 0.7rem; padding: 0.6rem 1.1rem; }
+.nav-links a.btn:hover { color: var(--surface); }
+#clients h2 { max-width: 30ch; }
+.quotes-3 { grid-template-columns: repeat(3, 1fr); }
+.quotes-3 .quote { padding: 2.4rem; }
+.quotes-3 .quote blockquote { font-size: clamp(1.1rem, 1.6vw, 1.3rem); }
+.names { font-family:'Bodoni Moda', serif; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height:1.7; color: var(--ink); max-width: 64ch; margin-bottom: 3rem; }
+.names span + span::before { content:'·'; margin:0 0.7rem; color: var(--gold); }
+.credential { font-family: ui-monospace, 'JetBrains Mono', monospace; font-size:0.72rem; letter-spacing:0.12em; text-transform:uppercase; color: var(--gold-text); margin-top: 2.4rem; }
+.faq { list-style:none; }
+.faq li { padding:1.1rem 0; border-bottom:1px solid var(--hairline); }
+.faq li:first-child { border-top:1px solid var(--hairline); }
+.card .faq h3 { font-size:1.05rem; margin-bottom:0.2rem; }
+.card .faq p { margin:0; font-size:0.95rem; }
+.activism { background: var(--ink); border-top: 1px solid rgba(211,180,99,0.18); padding: 2.4rem 4rem; text-align: center; font-family: 'Bodoni Moda', serif; font-style: italic; font-size: 1.15rem; color: var(--gold-on-ink); }
+.footer-section { border-top: 1px solid rgba(220,211,196,0.08); }
+.coming-soon { font-size: 0.85rem; color: var(--on-ink-label); }
+@media (max-width: 960px) {
+  .nav-links { position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:1.2rem; padding:1.6rem 2rem; background:var(--cream); border-bottom:1px solid var(--hairline); }
+  .quotes-3 { grid-template-columns: 1fr; }
+  .activism { padding: 2rem; }
+}
+
+.inline-link { color: var(--sage-text); text-underline-offset: 3px; }
+
+/* ── FADE IN ── */
+@media (prefers-reduced-motion: no-preference) {
+  .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .fade-in.visible { opacity: 1; transform: none; }
+}
+
+/* ── ARTISTRY PAGE (performance register: mauve) ── */
+:root {
+  --sage: var(--mauve);
+  --sage-text: var(--mauve-text);
+  --sage-deep: var(--mauve-deep);
+  --sage-tint: var(--mauve-tint);
+  --sage-on-ink: var(--mauve-on-ink);
+}
+/* ── FORM ── */
+.contact-form {
+  background: var(--surface);
+  border-radius: 16px;
+  box-shadow: 0 3px 10px rgba(46,43,37,0.16);
+  padding: 2.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-family: ui-monospace, 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--label);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  background: var(--cream);
+  border: 1px solid var(--hairline);
+  padding: 0.9rem 1rem;
+  color: var(--ink);
+  font-family: 'Figtree', sans-serif;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s;
+  -webkit-appearance: none;
+  border-radius: 8px;
+}
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus { border-color: var(--sage); outline: 2px solid var(--sage); outline-offset: 1px; }
+.form-group textarea { resize: vertical; min-height: 130px; }
+.form-group select option { background: var(--cream); }
+
+.form-submit-note {
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+  line-height: 1.7;
+}
+.form-submit-note a { color: var(--gold-text); text-decoration: none; }
+.form-submit-note a:hover { color: var(--gold); }
+.form-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; }
+.page-header-photo img { object-position: 50% 25%; }
+.next { background: var(--mauve-deep); color: var(--surface); }
+.next-inner { max-width:1100px; margin:0 auto; padding:3rem 4rem; display:grid; grid-template-columns:auto 1fr; gap:3rem; align-items:center; }
+.next-date { font-family:'Bodoni Moda', serif; font-size:clamp(2rem, 4vw, 3rem); line-height:1.05; color:var(--gold-on-ink); }
+.next-date span { display:block; font-family: ui-monospace, 'JetBrains Mono', monospace; font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--mauve-tint); margin-bottom:0.7rem; }
+.next h2 { font-family:'Bodoni Moda', serif; font-weight:500; font-size:clamp(1.4rem, 2.4vw, 1.9rem); line-height:1.2; margin-bottom:0.5rem; }
+.next p { color:var(--mauve-tint); max-width:60ch; }
+.bio { max-width:780px; }
+.programs { display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:1rem; }
+.program { border:1px solid var(--hairline); border-radius:16px; padding:2.4rem 2.2rem; background:var(--cream); display:flex; flex-direction:column; }
+.program-kind { font-family: ui-monospace, 'JetBrains Mono', monospace; font-size:0.66rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--mauve-text); margin-bottom:1rem; }
+.program h3 { font-family:'Bodoni Moda', serif; font-weight:500; font-size:1.5rem; line-height:1.2; margin-bottom:1rem; }
+.section .program p { font-size:0.97rem; }
+.program .text-link { display:block; margin-top:0.7rem; }
+.program .links { margin-top:auto; }
+.videos { display:grid; grid-template-columns:repeat(3, 1fr); gap:28px 20px; list-style:none; margin:1rem 0 2.4rem; }
+.video { display:block; position:relative; aspect-ratio:16/9; border-radius:12px; overflow:hidden; background:var(--mauve-deep); }
+.video img, .video iframe { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; border:0; }
+.video::after { content:''; position:absolute; left:50%; top:50%; width:56px; height:56px; transform:translate(-50%,-50%); border-radius:50%; background:rgba(32,30,29,0.78) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23f9f4ed'/%3E%3C/svg%3E") center/30px no-repeat; }
+.video.playing::after { display:none; }
+.video:focus-visible { outline:2px solid var(--mauve); outline-offset:3px; }
+.videos h3 { font-family:'Bodoni Moda', serif; font-weight:500; font-size:1.15rem; line-height:1.3; margin-top:0.9rem; }
+.section .videos p { font-size:0.88rem; margin:0.2rem 0 0; }
+@media (max-width: 960px) {
+  .form-grid, .programs, .videos { grid-template-columns:1fr; }
+  .contact-form { padding: 2rem; }
+  .next-inner { grid-template-columns:1fr; gap:1.4rem; padding:2.6rem 2rem; }
+}
+
+</style>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-brand">
+    <img src="images/brand/mask-gold.png" alt="" class="nav-brand-mask"/>
+    <img src="images/brand/wordmark-gold.png" alt="Jayme Alilaw" class="nav-brand-wordmark"/>
+  </a>
+  <ul class="nav-links">
+    <li><a href="coaching.html">Coaching</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="https://jaymealilaw.substack.com/">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li class="nav-cta"><a href="https://calendly.com/jaymealilaw/chemistry-session" class="btn btn-gold">Book a chemistry call</a></li>
+  </ul>
+  <div class="hamburger" onclick="document.querySelector('.nav-links').style.display=document.querySelector('.nav-links').style.display==='flex'?'none':'flex'">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<section class="page-header">
+  <div class="page-header-photo">
+    <img src="images/blog-hero.jpg" alt="Jayme Alilaw in a black sleeveless top and gold hoop earrings"/>
+  </div>
+  <div class="page-header-overlay"></div>
+  <div class="page-header-content">
+    <div class="mobile-photo"><img src="images/blog-hero.jpg" alt="Jayme Alilaw in a black sleeveless top and gold hoop earrings"/></div>
+    <div class="page-eyebrow">Artistry · Opera singer · Producer</div>
+    <h1 class="page-title">I sing the stories that <em>need to be heard.</em></h1>
+    <p class="page-intro">Opera, concert repertoire, Spirituals and new works. More than 21 years on professional stages, including a decade as a Resident Artist with The Atlanta Opera.</p>
+    <div class="hero-actions" style="margin-top:2.2rem">
+      <a href="#watch" class="btn btn-gold">Watch and listen</a>
+      <a href="#booking" class="btn btn-outline">Book a performance</a>
+    </div>
+  </div>
+</section>
+
+<!-- NEXT ON STAGE: remove or replace after February 12, 2027 -->
+<section class="next" id="next">
+  <div class="next-inner">
+    <div class="next-date"><span>Next on stage</span>February 12, 2027</div>
+    <div>
+      <h2>Alpharetta Symphony debut: <em>Impressions of Paris</em></h2>
+      <p>Singing Maurice Ravel's <em>Shéhérazade</em> and <em>Cinq mélodies populaires grecques</em>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BIOGRAPHY -->
+<section class="section fade-in" id="bio">
+  <div class="section-label">Biography</div>
+  <h2>Trained in the classics. Committed to the <em>whole canon.</em></h2>
+  <div class="bio">
+    <p>Born in California and based in metro Atlanta, soprano Jayme Alilaw has performed professionally for more than 21 years in opera, concert repertoire and Spirituals. She spent a decade as a Resident Artist with The Atlanta Opera, where her roles included Susanna in <em>Le Nozze di Figaro</em> and Maria in <em>En Mis Palabras</em>. She premiered the role of The Mother in <em>I Can't Breathe</em>, by composer Leslie Burrs and librettist Brandon J. Gibson, and sang Alice Bolden in the premiere of Jeff Crompton's <em>Buddy Bolden, The Opera</em>. She also co-founded the operatic improv troupe ImprOper at Dad's Garage Theater Company.</p>
+    <p>Alilaw champions the music of African American composers. She produced <em>La Femme Noire: The Celebrated Woman</em>, a concert of music, storytelling and poetry honoring African American women composers, poets and singers.</p>
+    <p>An Army veteran, Alilaw sang at military ceremonies in the United States and the Middle East, including during her deployment to Northern Iraq. She holds bachelor's and master's degrees in Vocal Performance and has taught singers since 2006. She is co-founder of Good Soil Production + Management. Offstage, she is an ICF Professional Certified Coach (PCC) who helps leaders turn their authenticity into authority.</p>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<div class="authority-band">
+<section class="section fade-in" id="programs">
+  <div class="section-label">Signature programs</div>
+  <h2>The work</h2>
+  <div class="programs">
+    <article class="program">
+      <div class="program-kind">Concert program · Educational residency</div>
+      <h3>La Femme Noire: The Celebrated Woman</h3>
+      <p>A concert celebrating African American women composers, poets and singers across time. It's an act of preservation and proclamation: making audible what has been kept quiet. Available as a single concert or a multi-day residency for schools, universities and arts organizations.</p>
+      <div class="links">
+        <a href="https://www.youtube.com/watch?v=59S4N45xVok" class="text-link">Watch the promo</a>
+        <a href="#booking" class="text-link">Ask about La Femme Noire</a>
+      </div>
+    </article>
+    <article class="program">
+      <div class="program-kind">Theatrical autobiography · One-woman show</div>
+      <h3>Sang Ms. Jayme</h3>
+      <p>My life, told through opera, Spirituals, R&amp;B and rap. From the Army to The Atlanta Opera to spiritual awakening, sung and spoken. It's about what happens when a woman stops explaining herself and becomes who she already was.</p>
+      <div class="links"><a href="#booking" class="text-link">Ask about Sang Ms. Jayme</a></div>
+    </article>
+    <article class="program">
+      <div class="program-kind">Operatic burlesque · First show Fall 2027</div>
+      <h3>Black Lilith Burlesque</h3>
+      <p>An irreverent, sensual and very dark night of music for people ready to be present with their pain, guilt and shame and still see themselves as whole. It draws on Florence Price, Puccini, Rosephanye Powell, William Grant Still and B.E. Boykin, and on Lilith: cast out, and sovereign anyway.</p>
+      <div class="links"><a href="https://jaymealilaw.substack.com/" class="text-link">Join the show interest list</a></div>
+    </article>
+  </div>
+</section>
+</div>
+
+<!-- WATCH -->
+<section class="section fade-in" id="watch">
+  <div class="section-label">Recordings</div>
+  <h2>Watch and listen</h2>
+  <ul class="videos">
+    <li><a class="video" href="https://www.youtube.com/watch?v=Byd0bqhslzo" data-yt="Byd0bqhslzo" aria-label="Play Summertime at St. James"><img src="https://i.ytimg.com/vi/Byd0bqhslzo/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"/></a><h3>Summertime at St. James</h3><p>Live with Tiffany Goode and the Goode Stuff Experience</p></li>
+    <li><a class="video" href="https://www.youtube.com/watch?v=U2sLxkVR6_w" data-yt="U2sLxkVR6_w" aria-label="Play Night"><img src="https://i.ytimg.com/vi/U2sLxkVR6_w/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"/></a><h3>Night</h3><p>Florence Price</p></li>
+    <li><a class="video" href="https://www.youtube.com/watch?v=GNuM1nSCVvU" data-yt="GNuM1nSCVvU" aria-label="Play Alice Bolden's Prayer"><img src="https://i.ytimg.com/vi/GNuM1nSCVvU/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"/></a><h3>Alice Bolden's Prayer</h3><p><em>Buddy Bolden, The Opera</em>, Jeff Crompton</p></li>
+    <li><a class="video" href="https://www.youtube.com/watch?v=_3SngxN842k" data-yt="_3SngxN842k" aria-label="Play I Want To Die While You Love Me"><img src="https://i.ytimg.com/vi/_3SngxN842k/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"/></a><h3>I Want To Die While You Love Me</h3><p>Rosephanye Powell</p></li>
+    <li><a class="video" href="https://www.youtube.com/watch?v=bD1kx94kGUk" data-yt="bD1kx94kGUk" aria-label="Play Dry Bones"><img src="https://i.ytimg.com/vi/bD1kx94kGUk/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"/></a><h3>Dry Bones</h3><p>Five Creek-Freedman Spirituals, a salute to Margaret Bonds</p></li>
+    <li><a class="video" href="https://www.youtube.com/watch?v=IMQNeLeCXlM" data-yt="IMQNeLeCXlM" aria-label="Play Moments in Sonder"><img src="https://i.ytimg.com/vi/IMQNeLeCXlM/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"/></a><h3>Moments in Sonder</h3><p>B.E. Boykin</p></li>
+    <li><a class="video" href="https://www.youtube.com/watch?v=Eiw8w1Zv0qU" data-yt="Eiw8w1Zv0qU" aria-label="Play Four Songs to Poems by William Blake"><img src="https://i.ytimg.com/vi/Eiw8w1Zv0qU/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"/></a><h3>Four Songs to Poems by William Blake</h3><p>Nailah Nombeko</p></li>
+    <li><a class="video" href="https://www.youtube.com/watch?v=YATMHWQ9V9I" data-yt="YATMHWQ9V9I" aria-label="Play Mary, Did You Know?"><img src="https://i.ytimg.com/vi/YATMHWQ9V9I/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"/></a><h3>Mary, Did You Know?</h3></li>
+    <li><a class="video" href="https://www.youtube.com/watch?v=ASy4TocaSxM" data-yt="ASy4TocaSxM" aria-label="Play Ave Maria"><img src="https://i.ytimg.com/vi/ASy4TocaSxM/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"/></a><h3>Ave Maria</h3><p>A Very Wintergreen Christmas</p></li>
+  </ul>
+  <a href="https://www.youtube.com/@sangmsjayme" class="text-link">More on YouTube</a>
+</section>
+
+<!-- PRODUCING -->
+<div class="authority-band">
+<section class="section fade-in" id="producing">
+  <div class="section-label">Producing</div>
+  <h2>Good Soil Production + Management</h2>
+  <p>I co-founded Good Soil to make performance that belongs to its community. We produce outdoor concerts, short operas and multidisciplinary work, including the Good Soil: Garden Gallery Series.</p>
+</section>
+</div>
+
+<!-- BOOKING -->
+<section class="section fade-in" id="booking">
+  <div class="inquiry" style="max-width:860px; margin:0 auto">
+    <div class="section-label">Booking</div>
+    <h2>Bring a program to your stage.</h2>
+    <p>Concerts, recitals, residencies and collaborations. Tell me about your event and I'll be in touch.</p>
+    <form id="artistry-form" class="contact-form" name="artistry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="artistry"/>
+      <p style="position:absolute; left:-9999px;" aria-hidden="true"><label>Leave this field blank: <input name="bot-field" tabindex="-1"/></label></p>
+      <div class="form-grid">
+        <div class="form-group"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required/></div>
+        <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required/></div>
+        <div class="form-group"><label for="organization">Organization</label><input type="text" id="organization" name="organization" autocomplete="organization"/></div>
+        <div class="form-group"><label for="program">Which program</label>
+          <select id="program" name="program" required><option value="" disabled selected>Choose one</option><option>La Femme Noire</option><option>Sang Ms. Jayme</option><option>Concert or recital</option><option>Something else</option></select></div>
+      </div>
+      <div class="form-group"><label for="date-city">Date and city</label><input type="text" id="date-city" name="date-city" placeholder="A date, or flexible"/></div>
+      <div class="form-group"><label for="message">Tell me about your event</label><textarea id="message" name="message" required></textarea></div>
+      <button type="submit" class="btn btn-gold" style="border:none; cursor:pointer; width:100%;">Send inquiry</button>
+      <p id="artistry-form-status" class="form-submit-note" role="status" style="display:none;"></p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section" id="contact-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="images/brand/wordmark-gold.png" alt="Jayme Alilaw" style="height:18px; width:auto; display:block; margin-bottom:1.25rem;"/>
+      <p>I help leaders turn their authenticity into authority.</p>
+      <p style="margin-top:1rem;">
+        <a href="mailto:info@jayme-alilaw.com" style="color:var(--gold-on-ink); text-decoration:none;">info@jayme-alilaw.com</a>
+      </p>
+      <p class="coming-soon">Coming soon: Here's The Thing with Jayme Alilaw</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="speaking.html">Speaking</a></li>
+        <li><a href="artistry.html">Artistry</a></li>
+        <li><a href="coaching.html">Leadership Coaching</a></li>
+        <li><a href="soul-chart.html">Soul Chart Sessions</a></li>
+        <li><a href="readings.html">Astrology Readings</a></li>
+        <li><a href="resonant-voice.html">The Resonant Voice</a></li>
+        <li><a href="https://jaymealilaw.substack.com/">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Elsewhere</h4>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/jaymealilaw/">LinkedIn</a></li>
+        <li><a href="https://instagram.com/sangmsjayme">Instagram</a></li>
+        <li><a href="https://www.youtube.com/@sangmsjayme">YouTube</a></li>
+        <li><a href="https://jaymealilaw.substack.com/">Substack</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 From The Core Coaching, LLC. All Rights Reserved.</p>
+    <p>www.jayme-alilaw.com</p>
+  </div>
+</footer>
+
+<script>
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+const f = document.getElementById('artistry-form');
+const st = document.getElementById('artistry-form-status');
+if (f) {
+  f.addEventListener('submit', function(e) {
+    e.preventDefault();
+    fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(f)).toString() })
+      .then(res => { if (!res.ok) throw new Error(res.status); st.textContent = "Thank you. I look forward to talking with you."; st.style.display = 'block'; f.reset(); })
+      .catch(() => { st.innerHTML = 'Something went wrong. Please email <a href="mailto:info@jayme-alilaw.com">info@jayme-alilaw.com</a> directly.'; st.style.display = 'block'; });
+  });
+}
+
+// Videos load from YouTube only when someone presses play
+document.querySelectorAll('[data-yt]').forEach(a => a.addEventListener('click', e => {
+  if (e.metaKey || e.ctrlKey || a.classList.contains('playing')) return;
+  e.preventDefault();
+  const p = document.createElement('iframe');
+  p.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.yt + '?autoplay=1';
+  p.title = a.getAttribute('aria-label').replace('Play ', '');
+  p.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  p.referrerPolicy = 'strict-origin-when-cross-origin';
+  a.classList.add('playing');
+  a.replaceChildren(p);
+}));
+</script>
+
+</body>
+</html>
