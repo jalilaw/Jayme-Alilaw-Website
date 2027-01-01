@@ -7,12 +7,12 @@
      Don't block it in robots.txt, or search engines can't see this noindex tag. -->
 <meta name="robots" content="noindex, nofollow"/>
 <title>Holiday Gift Certificates | Jayme Alilaw</title>
-<meta name="description" content="Give someone a one-on-one astrology reading with Jayme Alilaw. Gift certificates from $100."/>
+<meta name="description" content="Holiday gift certificate sales ended on December 31, 2026."/>
 
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Jayme Alilaw"/>
 <meta property="og:title" content="Holiday Gift Certificates from Jayme Alilaw"/>
-<meta property="og:description" content="Astrology readings, one on one, from $100."/>
+<meta property="og:description" content="Holiday gift certificate sales ended on December 31, 2026."/>
 <meta property="og:url" content="https://jayme-alilaw.com/holiday-gift"/>
 <meta property="og:image" content="https://jayme-alilaw.com/images/soul-chart-hero.jpg"/>
 <meta name="twitter:card" content="summary_large_image"/>
@@ -442,98 +442,6 @@ nav {
   .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
   .fade-in.visible { opacity: 1; transform: none; }
 }
-/* ── FORM ── */
-.contact-form {
-  background: var(--surface);
-  border-radius: 16px;
-  box-shadow: 0 3px 10px rgba(46,43,37,0.16);
-  padding: 2.75rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1.4rem;
-}
-
-.form-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.2rem;
-}
-
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.form-group label {
-  font-family: ui-monospace, 'JetBrains Mono', monospace;
-  font-size: 0.62rem;
-  font-weight: 400;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--label);
-}
-
-.form-group input,
-.form-group textarea,
-.form-group select {
-  background: var(--cream);
-  border: 1px solid var(--hairline);
-  padding: 0.9rem 1rem;
-  color: var(--ink);
-  font-family: 'Figtree', sans-serif;
-  font-size: 0.9rem;
-  outline: none;
-  transition: border-color 0.2s;
-  -webkit-appearance: none;
-  border-radius: 8px;
-}
-.form-group input:focus,
-.form-group textarea:focus,
-.form-group select:focus { border-color: var(--sage); outline: 2px solid var(--sage); outline-offset: 1px; }
-.form-group textarea { resize: vertical; min-height: 130px; }
-.form-group select option { background: var(--cream); }
-
-.form-submit-note {
-  font-size: 0.78rem;
-  color: var(--ink-faint);
-  line-height: 1.7;
-}
-.form-submit-note a { color: var(--gold-text); text-decoration: none; }
-.form-submit-note a:hover { color: var(--gold); }
-
-/* ── GIFT PAGE ── */
-.contact-form .form-group label { color:var(--ink-faint); font-size:0.7rem; }
-.contact-form .form-group input, .contact-form .form-group textarea { font-size:1rem; width:100%; }
-.gift-options { border:0; display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:1.4rem; }
-.gift-options legend { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
-.gift { position:relative; display:block; cursor:pointer; }
-.gift input { position:absolute; opacity:0; inset:0; width:100%; height:100%; cursor:pointer; }
-.section .select-note { font-size:0.95rem; margin:-1rem 0 1.6rem; }
-.section .select-note.missing { color:var(--mauve-deep); font-weight:700; }
-.gift-card { display:grid; grid-template-columns:1fr auto; gap:0.3rem 1.2rem; height:100%; align-content:start; background:var(--surface); border:1px solid var(--hairline); border-radius:16px; padding:1.8rem; transition:border-color .2s, background .2s; }
-.gift:hover .gift-card { border-color:var(--sage); }
-.gift input:checked + .gift-card { background:var(--sage-tint); border-color:var(--sage-deep); box-shadow:inset 0 0 0 1px var(--sage-deep); }
-.gift input:focus-visible + .gift-card { outline:2px solid var(--sage-deep); outline-offset:3px; }
-.gift-name { font-family:'Bodoni Moda', serif; font-weight:500; font-size:1.35rem; line-height:1.25; color:var(--ink); }
-.gift-price { font-family:'Bodoni Moda', serif; font-weight:500; font-size:1.6rem; line-height:1.1; color:var(--ink); }
-.gift-dur { grid-column:1/-1; font-family:ui-monospace,'JetBrains Mono',monospace; font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--sage-text); }
-.gift-desc { grid-column:1/-1; font-size:0.98rem; line-height:1.6; color:var(--ink-muted); margin-top:0.4rem; }
-.form-row > .form-group { min-width:0; }
-.section .form-submit-note { font-size:0.9rem; margin:0; max-width:none; }
-.section .gift-terms { font-size:0.85rem; color:var(--ink-faint); margin:1.6rem 0 0; max-width:80ch; }
-.gift-done { background:var(--sage-tint); border-radius:16px; padding:2.75rem; }
-.gift-done h3 { font-family:'Bodoni Moda', serif; font-weight:500; font-size:1.6rem; color:var(--sage-deep); margin-bottom:0.6rem; }
-.gift-done p { margin:0; }
-.gift-done .pay-line, .cta-band .pay-line { font-size:1rem; }
-.pay-line { font-weight:600; line-height:1.7; }
-.pay-line span { display:block; }
-.pay-line span + span { margin-top:1.7em; }
-#gift-done { scroll-margin-top:110px; }
-.gift-done .pay-line { margin-top:1.2rem; color:var(--ink); }
-.cta-band .pay-line { margin-top:1.8rem; color:var(--gold-on-ink); }
-[hidden] { display:none !important; }
-@media (max-width: 960px) { .gift-options, .form-row { grid-template-columns:1fr; } .contact-form { padding:2rem; } .gift-done { padding:2rem 1.8rem; } }
 </style>
 </head>
 <body>
@@ -562,80 +470,12 @@ nav {
   <div class="page-header-overlay"></div>
   <div class="page-header-content">
     <div class="page-eyebrow">Holiday gift certificates</div>
-    <h1 class="page-title">Give them time <em>with their own chart.</em></h1>
-    <p class="page-intro">A gift certificate for a one-on-one astrology reading with me. You choose the reading and write the note. They choose the day.</p>
-    <div class="facts"><span>From $100</span><span>On Zoom</span><span>On sale through December 31</span></div>
-    <div class="hero-actions"><a href="#gift" class="btn btn-gold">Choose a gift</a></div>
+    <h1 class="page-title">Holiday certificates <em>have ended.</em></h1>
+    <p class="page-intro">Sales closed on December 31, 2026. You can still book a reading with me any time.</p>
+    <p class="page-intro" style="margin-top:1rem">If you have a certificate, it's still good. Use the booking link printed on it, or email <a href="mailto:coaching@jayme-alilaw.com" style="color:var(--sage-text)">coaching@jayme-alilaw.com</a>.</p>
+    <div class="hero-actions" style="margin-top:2.2rem"><a href="/readings" class="btn btn-gold">See the readings</a></div>
   </div>
 </section>
-
-<!-- GIFT FORM -->
-<section class="section" id="gift">
-  <div class="section-label">Choose a gift</div>
-  <h2>Two readings. <em>Choose the one that fits them.</em></h2>
-  <p class="select-note" id="select-note" role="status">Tap a reading below to select it, then fill in the form.</p>
-  <form id="gift-form" name="holiday-gift" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-    <input type="hidden" name="form-name" value="holiday-gift"/>
-    <p style="position:absolute; left:-9999px;" aria-hidden="true"><label>Leave this field blank: <input name="bot-field" tabindex="-1"/></label></p>
-    <fieldset class="gift-options">
-      <legend>Choose a gift certificate</legend>
-        <label class="gift">
-          <input type="radio" name="gift" value="Mini Reading ($100)" required/>
-          <span class="gift-card">
-            <span class="gift-name">Mini Reading</span><span class="gift-price">$100</span>
-            <span class="gift-dur">30 minutes</span>
-            <span class="gift-desc">One question or theme in their chart.</span>
-          </span>
-        </label>
-        <label class="gift">
-          <input type="radio" name="gift" value="Natal Chart Reading ($250)" required/>
-          <span class="gift-card">
-            <span class="gift-name">Natal Chart Reading</span><span class="gift-price">$250</span>
-            <span class="gift-dur">90 minutes</span>
-            <span class="gift-desc">Their full birth chart. The regular price is $300.</span>
-          </span>
-        </label>
-    </fieldset>
-    <div class="contact-form">
-      <div class="form-row">
-        <div class="form-group"><label for="buyer-name">Your name</label><input type="text" id="buyer-name" name="buyer-name" autocomplete="name" required/></div>
-        <div class="form-group"><label for="buyer-email">Your email</label><input type="email" id="buyer-email" name="email" autocomplete="email" required/></div>
-      </div>
-      <div class="form-group"><label for="recipient">Who it's for (name on the certificate)</label><input type="text" id="recipient" name="recipient" autocomplete="off" required/></div>
-      <div class="form-group"><label for="note">A note to them (optional)</label><textarea id="note" name="note"></textarea></div>
-      <button type="submit" class="btn btn-gold" id="gift-submit" style="white-space:normal;">Request this certificate</button>
-      <p class="form-submit-note" >You'll see how to pay next. Once it's paid, I'll email you the certificate to pass on.</p>
-      <p class="form-submit-note" id="gift-error" role="alert" hidden>Something went wrong. Please email <a href="mailto:coaching@jayme-alilaw.com">coaching@jayme-alilaw.com</a> and I'll take care of it.</p>
-    </div>
-    <p class="gift-terms">Holiday certificates are on sale through December 31, 2026. Readings are held on Zoom and should be booked within one year of purchase. After that, the amount paid can still be applied toward a reading at the regular price. One free reschedule with 24 hours' notice; a no-show forfeits the reading. Each certificate covers the reading checked on it. Transferable; not refundable or redeemable for cash.</p>
-  </form>
-  <div class="gift-done" id="gift-done" role="status" tabindex="-1" hidden><h3>Thank you. I have your request.</h3><p>To pay for your certificate, use whichever of these is easiest. Once it's paid, I'll email you the certificate to pass on.</p><p class="pay-line"><span>Venmo @jayme-alilaw</span> <span>Cash App $Jalilaw</span> <span>Zelle coaching@jayme-alilaw.com</span></p></div>
-</section>
-
-<!-- HOW IT WORKS -->
-<div class="authority-band">
-  <section class="section section-narrow">
-    <div class="section-label">How it works</div>
-    <h2>You give it. <em>They book it.</em></h2>
-    <ol class="arc">
-      <li><div><h3>You choose</h3><p>Pick a reading, tell me who it's for, and pay by Venmo, Cash App or Zelle.</p></div></li>
-      <li><div><h3>I send the certificate</h3><p>It comes to your email with their name and your note, so you decide when they see it.</p></div></li>
-      <li><div><h3>They choose the time</h3><p>The certificate tells them where to book online. I hold one reading per week, in the order certificates are redeemed.</p></div></li>
-    </ol>
-  </section>
-</div>
-
-<!-- CLOSING CTA -->
-<div class="closing" style="padding-top:6rem">
-<section class="cta-band">
-  <div class="cta-band-inner">
-    <div class="cta-eyebrow">Holiday gift certificates</div>
-    <h2 class="cta-heading">Ask me which one fits.</h2>
-    <p class="cta-note" style="margin-top:0">Email <a href="mailto:coaching@jayme-alilaw.com">coaching@jayme-alilaw.com</a>, tell me a little about them, and I'll point you to the right reading.</p>
-    <p class="pay-line"><span>Venmo @jayme-alilaw</span> <span>Cash App $Jalilaw</span> <span>Zelle coaching@jayme-alilaw.com</span></p>
-  </div>
-</section>
-</div>
 
 <!-- FOOTER -->
 <footer class="footer-section" id="contact-footer">
@@ -676,49 +516,6 @@ nav {
     <p>www.jayme-alilaw.com</p>
   </div>
 </footer>
-
-<script>
-const form = document.getElementById('gift-form');
-const button = document.getElementById('gift-submit');
-const error = document.getElementById('gift-error');
-
-/* No reading selected: say so next to the readings instead of leaving the buyer at the button. */
-const selectNote = document.getElementById('select-note');
-const selectText = selectNote.textContent;
-button.addEventListener('click', e => {
-  if (form.querySelector('input[name="gift"]:checked')) return;
-  e.preventDefault();
-  selectNote.textContent = 'Please select a reading below, then send your request again.';
-  selectNote.classList.add('missing');
-  document.getElementById('gift').scrollIntoView();
-});
-form.addEventListener('change', e => {
-  if (e.target.name !== 'gift') return;
-  selectNote.textContent = selectText;
-  selectNote.classList.remove('missing');
-});
-
-form.addEventListener('submit', async e => {
-  e.preventDefault();
-  button.disabled = true;
-  error.hidden = true;
-  try {
-    const res = await fetch('/', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(new FormData(form)).toString()
-    });
-    if (!res.ok) throw new Error(res.status);
-    form.hidden = true;
-    const done = document.getElementById('gift-done');
-    done.hidden = false;
-    done.focus();
-  } catch (err) {
-    error.hidden = false;
-  }
-  button.disabled = false;
-});
-</script>
 
 </body>
 </html>
